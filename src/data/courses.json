@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "React Development",
+    "instructor": "John Smith",
+    "duration": "30 Hours",
+    "price": 250,
+    "studentsCount": 20,
+    "status": "Open",
+    "description": "Complete React course for beginners covering components, props, state, hooks, routing, and API handling."
+  },
+  {
+    "id": 2,
+    "title": "JavaScript ES6+",
+    "instructor": "Sarah Johnson",
+    "duration": "25 Hours",
+    "price": 180,
+    "studentsCount": 35,
+    "status": "Open",
+    "description": "Modern JavaScript course covering ES6 syntax, arrays, objects, promises, async functions, and modules."
+  },
+  {
+    "id": 3,
+    "title": "Web Design Basics",
+    "instructor": "Michael Brown",
+    "duration": "20 Hours",
+    "price": 150,
+    "studentsCount": 18,
+    "status": "Closed",
+    "description": "Introduction to professional web design using HTML, CSS, layouts, colors, typography, and responsive design."
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Lina Ahmad",
+    "email": "lina@example.com",
+    "major": "Computer Science",
+    "age": 21
+  },
+  {
+    "id": 2,
+    "name": "Omar Khaled",
+    "email": "omar@example.com",
+    "major": "Information Technology",
+    "age": 22
+  },
+  {
+    "id": 3,
+    "name": "Maya Hassan",
+    "email": "maya@example.com",
+    "major": "Software Engineering",
+    "age": 20
+  }
+]
